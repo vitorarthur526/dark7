@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+
+<html lang="pt">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>DARK 7 | Cybersecurity</title>
+
+<style>
+
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{background:#080808;color:white;font-family:Arial,sans-serif}
+
+header{padding:22px 8%;display:flex;justify-content:space-between;border-bottom:1px solid #292929}
+
+.logo{font-size:27px;font-weight:900;color:#ff2929}
+
+.logo span{color:white}
+
+nav a{color:#ccc;text-decoration:none;margin-left:15px}
+
+.hero{text-align:center;padding:110px 20px;background:radial-gradient(circle,#3b1010,#080808 70%)}
+
+.hero h1{font-size:75px;font-weight:900}
+
+.hero h1 span{color:#ff2929}
+
+.hero p{color:#aaa;max-width:500px;margin:20px auto;line-height:1.7}
+
+.btn{display:inline-block;background:#ed2020;color:white;text-decoration:none;padding:15px 25px;border-radius:6px;margin-top:20px}
+
+section{padding:65px 8%}
+
+h2{text-align:center;font-size:30px;margin-bottom:35px}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+
+.card{background:#121212;border:1px solid #333;border-radius:12px;padding:25px}
+
+.card h3{margin:12px 0}
+
+.card p{color:#aaa;line-height:1.6;font-size:14px}
+
+.price{font-size:32px;color:#ff2929;margin:15px 0}
+
+footer{text-align:center;padding:30px;color:#777;border-top:1px solid #333}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">DARK <span>7</span></div>
+
+<nav><a href="#tools">Ferramentas</a><a href="#plans">Planos</a></nav>
+
+</header>
+
+<div class="hero">
+
+<h1>DARK <span>7</span></h1>
+
+<p>Explore o mundo da cibersegurança. Proteja os seus dados, aprenda e descubra ferramentas digitais.</p>
+
+<a class="btn" href="#tools">EXPLORAR PLATAFORMA</a>
+
+</div>
+
+<section id="tools">
+
+<h2>As nossas ferramentas</h2>
+
+<div class="grid">
+
+<div class="card"><h3>🔐 Password Security</h3><p>Aprenda a criar palavras-passe fortes e proteger as suas contas.</p></div>
+
+<div class="card"><h3>🌐 URL Safety</h3><p>Aprenda a identificar links suspeitos e tentativas de phishing.</p></div>
+
+<div class="card"><h3>🛡️ Security Center</h3><p>Conheça boas práticas de segurança digital.</p></div>
+
+<div class="card"><h3>💻 Cyber Academy</h3><p>Aprenda hacking ético e cibersegurança.</p></div>
+
+</div>
+
+</section>
+
+<section id="plans">
+
+<h2>Planos DARK 7</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<h3>FREE</h3>
+
+<div class="price">0€</div>
+
+<p>Acesso aos conteúdos gratuitos.</p>
+
+</div>
+
+<div class="card">
+
+<h3>PRO</h3>
+
+<div class="price">4,99€/mês</div>
+
+<p>Ferramentas avançadas, cursos e relatórios exclusivos.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>© 2026 DARK 7 | Cybersecurity Platform</footer>
+
+</body>
+
+</html>
